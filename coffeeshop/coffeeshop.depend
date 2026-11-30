@@ -1,0 +1,64 @@
+# depslib dependency file v1.0
+1795843591 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\bonus\bonus.cpp
+
+1795837150 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\bst\transaksibst_nim2.cpp
+
+1796038771 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\bst\trsansaksibst_103012400084.cpp
+	"transaksiBST.h"
+
+1796038771 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\interface.cpp
+	"interface.h"
+
+1796038771 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\khusus\khusus.cpp
+	"khusus.h"
+
+1796038771 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\coffeeshop_103012400084..cpp
+	"coffeeshop.h"
+
+1795836062 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\coffeeshop_nim2.cpp
+
+1796038771 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\loyalty_103012400084.cpp
+	"loyalty.h"
+
+1795836127 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\loyalty_nim2.cpp
+
+1796038770 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\pelanggan_103012400084.cpp
+	"pelanggan.h"
+
+1795836199 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\pelanggan_nim2.cpp
+
+1796038771 c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\bst\transaksibst.h
+	<iostream>
+	<string>
+
+1796038771 source:c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\main.cpp
+	"interface.h"
+	"dummy.h"
+
+1796038770 c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\coffeeshop.h
+	<iostream>
+	<string>
+
+1796038770 c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\loyalty.h
+	"pelanggan.h"
+	"coffeeshop.h"
+
+1796038771 c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\mll-02\pelanggan.h
+	<iostream>
+	<string>
+
+1796038771 c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\interface.h
+	<cstdlib>
+	"MLL-02/loyalty.h"
+	"BST/transaksiBST.h"
+	"khusus/khusus.h"
+
+1796038771 c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\khusus\khusus.h
+	"../MLL-02/loyalty.h"
+	"../BST/transaksiBST.h"
+
+1796038886 c:\users\septy\onedrive\documents\tubes std\tugas-besar-kelompok_r\coffeeshop\dummy.h
+	"MLL-02/loyalty.h"
+	"BST/transaksiBST.h"
+	"khusus/khusus.h"
+
